@@ -1,0 +1,9 @@
+Package: com.ning.roundedcorners
+Name: Rounded Corners
+Version: 1.0
+Architecture: iphoneos-arm64e
+Description: 微信全界面圆角与分组卡片重构版（原生 Objective-C 重写，默认全功能解锁，兼容 Rootless 与 RootHide）
+Maintainer: Ning&wkk
+Author: Ning&wkk
+Section: 微信插件
+Depends: mobilesubstrate (>= 0.9.5000)
